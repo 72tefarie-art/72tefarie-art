@@ -27,7 +27,7 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Cormorant+Garamond&size=20&duration=4000&pause=1200&color=F3E6D0&center=true&vCenter=true&width=640&lines=Build+it+with+intention%2C+finish+it+with+flair;Quiet+luxury+meets+clean+code" alt="quote" />
+<img src="https://readme-typing-svg.demolab.com?font=Cormorant+Garamond&size=20&duration=4000&pause=1200&color=F3E6D0&center=true&vCenter=true&width=640&lines=Build+it+with+intention%2C+finish+it+with+flair;Design+meets+clean+code" alt="quote" />
 
 ---
 
