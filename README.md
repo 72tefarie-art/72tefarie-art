@@ -28,7 +28,8 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Cormorant+Garamond&size=20&duration=4000&pause=1200&color=F3E6D0&center=true&vCenter=true&width=640&lines=Build+it+with+intention%2C+finish+it+with+flair;Design+meets+clean+code" alt="quote" />
+<img width="800" height="170" alt="quote-4" src="https://github.com/user-attachments/assets/aabb8fb4-c365-46aa-afc7-8bf299c7bfe9" />
+
 
 ---
 
