@@ -23,7 +23,7 @@
 - 💬 Ask me about AI products, vector retrieval, combinatorial rules, event optimization, and venture scouting in AI & deep tech
 - 📫 How to reach me: [LinkedIn](https://linkedin.com/in/tsegeredatefarie) or [Substack](https://substack.com/@tsegeredatefarie)
 - 😄 Pronouns: She/Her
-- ⚡ Fun fact: **[your input]**
+- ⚡ Fun fact: **[I love playing the Sims]**
 
 <div align="center">
 
@@ -69,7 +69,5 @@
 </p>
 
 <img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&size=22&duration=3000&pause=800&color=E8C48A&center=true&vCenter=true&width=600&lines=Thank+you+for+visiting+%F0%9F%8C%B9" alt="footer text" />
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=3d0c14,6b1426,c9a06a&height=110&section=footer" alt="footer" />
 
 </div>
