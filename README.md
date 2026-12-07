@@ -3,7 +3,8 @@
 <img width="800" height="170" alt="print-header" src="https://github.com/user-attachments/assets/62f1eee8-a203-4634-a3f7-37b10cc41886" />
 
 
-<img width="800" height="170" alt="intro-typing-4" src="https://github.com/user-attachments/assets/7ac2b9d5-89b4-4476-821f-0303af88a756" />
+<img width="800" height="170" alt="intro-typing-5" src="https://github.com/user-attachments/assets/00fde08b-7c0a-4913-accd-cd687b5130b3" />
+
 
 
 <p>
