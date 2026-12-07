@@ -1,6 +1,7 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/72tefarie-art/72tefarie-art/main/print-header.gif" alt="header" />
+<img width="800" height="170" alt="1796685853959_image" src="https://github.com/user-attachments/assets/eefac5f2-7473-4014-a224-438549b93862" />
+
 
 <img src="https://raw.githubusercontent.com/72tefarie-art/72tefarie-art/main/intro-typing.gif" alt="intro" />
 
