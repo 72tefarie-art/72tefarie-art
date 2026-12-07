@@ -69,8 +69,6 @@
   <a href="https://github.com/72tefarie-art/driving-sim-lowtech"><img src="https://github-readme-stats.vercel.app/api/pin/?username=72tefarie-art&repo=driving-sim-lowtech&hide_border=true&bg_color=3d0c14&title_color=e8c48a&text_color=f3e6d0&icon_color=b03a5b" alt="driving-sim-lowtech" /></a>
 </p>
 
-<img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&size=22&duration=3000&pause=800&color=E8C48A&center=true&vCenter=true&width=600&lines=Thank+you+for+visiting+%F0%9F%8C%B9" alt="footer text" />
-
 <img width="800" height="170" alt="footer-4" src="https://github.com/user-attachments/assets/7e9d5dff-9887-43d9-a3e3-5aa35b742df3" />
 
 
