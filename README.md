@@ -1,10 +1,8 @@
-<img width="800" height="170" alt="print-header" src="https://github.com/user-attachments/assets/0d992270-d24e-4fc4-9c0f-bb9cfb604730" />
-
 <div align="center">
 
 <img src="https://raw.githubusercontent.com/72tefarie-art/72tefarie-art/main/print-header.gif" alt="header" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&weight=600&size=28&duration=3000&pause=900&color=E8C48A&center=true&vCenter=true&width=760&lines=AI+Builder+%E2%80%A2+Venture+Scout+(AI+%26+Deep+Tech);Building+AI+engines%2C+vector+retrieval%2C+combinatorial+tools;Washington+D.C.+%F0%9F%8C%B9" alt="Typing SVG" />
+<img src="https://raw.githubusercontent.com/72tefarie-art/72tefarie-art/main/intro-typing.gif" alt="intro" />
 
 <p>
   <a href="https://linkedin.com/in/tsegeredatefarie"><img src="https://img.shields.io/badge/LinkedIn-6b1426?style=for-the-badge&logo=linkedin&logoColor=f3e6d0" alt="LinkedIn" /></a>
@@ -17,9 +15,9 @@
 ## Hi there 👋
 
 - 🔭 I'm currently working on AI engines and tools: Taste-Space (hybrid vector retrieval), Event Optimizer, and Mahjongg AI
-- 🌱 I'm currently learning ****
-- 👯 I'm looking to collaborate on AI builds and deep tech ventures ****
-- 🤔 I'm looking for help with ****
+- 🌱 I'm currently learning **[your input]**
+- 👯 I'm looking to collaborate on AI builds and deep tech ventures **[adjust as needed]**
+- 🤔 I'm looking for help with **[your input]**
 - 💬 Ask me about AI products, vector retrieval, combinatorial rules, event optimization, and venture scouting in AI & deep tech
 - 📫 How to reach me: [LinkedIn](https://linkedin.com/in/tsegeredatefarie) or [Substack](https://substack.com/@tsegeredatefarie)
 - 😄 Pronouns: She/Her
@@ -27,7 +25,7 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Cormorant+Garamond&size=20&duration=4000&pause=1200&color=F3E6D0&center=true&vCenter=true&width=640&lines=Build+it+with+intention%2C+finish+it+with+flair;Quiet+luxury+meets+clean+code" alt="quote" />
+<img src="https://raw.githubusercontent.com/72tefarie-art/72tefarie-art/main/quote.gif" alt="quote" />
 
 ---
 
@@ -68,6 +66,6 @@
   <a href="https://github.com/72tefarie-art/driving-sim-lowtech"><img src="https://github-readme-stats.vercel.app/api/pin/?username=72tefarie-art&repo=driving-sim-lowtech&hide_border=true&bg_color=3d0c14&title_color=e8c48a&text_color=f3e6d0&icon_color=b03a5b" alt="driving-sim-lowtech" /></a>
 </p>
 
-<img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&size=22&duration=3000&pause=800&color=E8C48A&center=true&vCenter=true&width=600&lines=Thank+you+for+visiting+%F0%9F%8C%B9" alt="footer text" />
+<img src="https://raw.githubusercontent.com/72tefarie-art/72tefarie-art/main/footer.gif" alt="footer text" />
 
 </div>
