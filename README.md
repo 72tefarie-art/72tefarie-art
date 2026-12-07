@@ -1,4 +1,4 @@
-<img width="736" height="414" alt=" -13" src="https://github.com/user-attachments/assets/e2b237b0-cc87-4de7-8ee9-06d9c1f68299" />
+/Users/tsege/Downloads/Gemini_Generated_Image_iob529iob529iob5.jpg
 <div align="center">
 
 <img src="https://raw.githubusercontent.com/72tefarie-art/72tefarie-art/main/print-header.gif" alt="header" />
