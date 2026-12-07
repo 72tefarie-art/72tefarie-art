@@ -69,6 +69,6 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&size=22&duration=3000&pause=800&color=E8C48A&center=true&vCenter=true&width=600&lines=Thank+you+for+visiting+%F0%9F%8C%B9" alt="footer text" />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=3d0c14,6b1426,c9a06a&height=110&section=footer" alt="footer" />
+<img width="800" height="170" alt="footer-3" src="https://github.com/user-attachments/assets/459b21f5-3c20-4a6c-96ed-1ad9e9eac437" />
 
 </div>
