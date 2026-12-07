@@ -71,6 +71,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&size=22&duration=3000&pause=800&color=E8C48A&center=true&vCenter=true&width=600&lines=Thank+you+for+visiting+%F0%9F%8C%B9" alt="footer text" />
 
-<img width="800" height="170" alt="footer-3" src="https://github.com/user-attachments/assets/459b21f5-3c20-4a6c-96ed-1ad9e9eac437" />
+<img width="800" height="170" alt="footer-4" src="https://github.com/user-attachments/assets/7e9d5dff-9887-43d9-a3e3-5aa35b742df3" />
+
 
 </div>
