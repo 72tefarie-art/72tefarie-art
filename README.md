@@ -3,7 +3,8 @@
 <img width="800" height="170" alt="print-header" src="https://github.com/user-attachments/assets/62f1eee8-a203-4634-a3f7-37b10cc41886" />
 
 
-<img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&weight=600&size=28&duration=3000&pause=900&color=E8C48A&center=true&vCenter=true&width=760&lines=AI+Builder+%E2%80%A2+Venture+Scout+(AI+%26+Deep+Tech);Building+AI+engines%2C+vector+retrieval%2C+combinatorial+tools;Washington+D.C.+%F0%9F%8C%B9" alt="Typing SVG" />
+<img width="800" height="170" alt="intro-typing-4" src="https://github.com/user-attachments/assets/7ac2b9d5-89b4-4476-821f-0303af88a756" />
+
 
 <p>
   <a href="https://linkedin.com/in/tsegeredatefarie"><img src="https://img.shields.io/badge/LinkedIn-6b1426?style=for-the-badge&logo=linkedin&logoColor=f3e6d0" alt="LinkedIn" /></a>
