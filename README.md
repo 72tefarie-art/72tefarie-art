@@ -1,4 +1,5 @@
-/Users/tsege/Downloads/Gemini_Generated_Image_iob529iob529iob5.jpg
+<img width="800" height="170" alt="1796685853959_image" src="https://github.com/user-attachments/assets/5432bf5c-fa49-4e7c-bfaf-517ba8d6181b" />
+
 <div align="center">
 
 <img src="https://raw.githubusercontent.com/72tefarie-art/72tefarie-art/main/print-header.gif" alt="header" />
