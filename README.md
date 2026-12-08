@@ -3,7 +3,8 @@
 <img width="800" height="170" alt="print-header" src="https://github.com/user-attachments/assets/cc18f3aa-de78-404e-8a81-36645ad148f9" />
 
 
-<img src="https://raw.githubusercontent.com/72tefarie-art/72tefarie-art/main/intro-typing.gif" alt="intro" />
+<img width="800" height="170" alt="intro-typing-5" src="https://github.com/user-attachments/assets/e40a627a-8c76-4d61-86bd-6dddb89aacc1" />
+
 
 <p>
   <a href="https://linkedin.com/in/tsegeredatefarie"><img src="https://img.shields.io/badge/LinkedIn-6b1426?style=for-the-badge&logo=linkedin&logoColor=f3e6d0" alt="LinkedIn" /></a>
