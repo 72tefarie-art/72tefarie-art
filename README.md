@@ -45,8 +45,10 @@
 
 ### 📊 GitHub Stats <img src="https://raw.githubusercontent.com/72tefarie-art/72tefarie-art/main/bow-sticker.gif" height="40" alt="bow" />
 <p align="center">
-  <a href="https://github.com/72tefarie-art?tab=repositories"><img src="https://img.shields.io/badge/Repositories-12-6b1426?style=for-the-badge&labelColor=3d0c14&logo=github&logoColor=e8c48a" alt="Repositories" /></a>
-  <a href="https://github.com/72tefarie-art?tab=stars"><img src="https://img.shields.io/badge/Stars-2-c9a06a?style=for-the-badge&labelColor=3d0c14&logo=github&logoColor=e8c48a" alt="Stars" /></a>
+  <img src="https://github-readme-stats.vercel.app/api?username=72tefarie-art&show_icons=true&hide_border=true&title_color=c9a06a&icon_color=c9a06a&text_color=e8c48a&bg_color=3d0c14&include_all_commits=true&count_private=true" alt="GitHub Stats" />
+</p>
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com?user=72tefarie-art&hide_border=true&background=3D0C14&ring=C9A06A&fire=E8C48A&currStreakLabel=C9A06A&sideLabels=C9A06A&currStreakNum=E8C48A&sideNums=E8C48A&dates=6B1426&stroke=6B1426" alt="GitHub Streak" />
 </p>
 
 <img src="https://raw.githubusercontent.com/72tefarie-art/72tefarie-art/main/sparkle-divider.gif" alt="divider" />
