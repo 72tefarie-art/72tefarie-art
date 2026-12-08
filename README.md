@@ -1,11 +1,8 @@
 <div align="center">
 
-<img width="800" height="170" alt="print-header" src="https://github.com/user-attachments/assets/62f1eee8-a203-4634-a3f7-37b10cc41886" />
+<img src="https://raw.githubusercontent.com/72tefarie-art/72tefarie-art/main/print-header.gif" alt="header" />
 
-
-<img width="800" height="170" alt="intro-typing-5" src="https://github.com/user-attachments/assets/00fde08b-7c0a-4913-accd-cd687b5130b3" />
-
-
+<img src="https://raw.githubusercontent.com/72tefarie-art/72tefarie-art/main/intro-typing.gif" alt="intro" />
 
 <p>
   <a href="https://linkedin.com/in/tsegeredatefarie"><img src="https://img.shields.io/badge/LinkedIn-6b1426?style=for-the-badge&logo=linkedin&logoColor=f3e6d0" alt="LinkedIn" /></a>
@@ -18,25 +15,32 @@
 ## Hi there 👋
 
 - 🔭 I'm currently working on AI engines and tools: Taste-Space (hybrid vector retrieval), Event Optimizer, and Mahjongg AI
-- 🌱 I'm currently learning how to ship and deploy ai projects in my ai portfolio and how to do that efficiently using ai agents.
-- 👯 I'm looking to collaborate on AI builds and deep tech ventures 
-- 🤔 I'm looking for help with how to think about my ai projects
+- 🌱 I'm currently learning **[your input]**
+- 👯 I'm looking to collaborate on AI builds and deep tech ventures **[adjust as needed]**
+- 🤔 I'm looking for help with **[your input]**
 - 💬 Ask me about AI products, vector retrieval, combinatorial rules, event optimization, and venture scouting in AI & deep tech
 - 📫 How to reach me: [LinkedIn](https://linkedin.com/in/tsegeredatefarie) or [Substack](https://substack.com/@tsegeredatefarie)
 - 😄 Pronouns: She/Her
-- ⚡ Fun fact: I've visited 11 states in America
+- ⚡ Fun fact: **[your input]**
 
 <div align="center">
 
-<img width="800" height="170" alt="quote-4" src="https://github.com/user-attachments/assets/aabb8fb4-c365-46aa-afc7-8bf299c7bfe9" />
+<img src="https://raw.githubusercontent.com/72tefarie-art/72tefarie-art/main/quote.gif" alt="quote" />
 
-
----
+<img src="https://raw.githubusercontent.com/72tefarie-art/72tefarie-art/main/sparkle-divider.gif" alt="divider" />
 
 ### 🛠️ Tech Stack
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,python,git,github,vscode" alt="Tech Stack" />
+  <img src="https://img.shields.io/badge/HTML-6b1426?style=for-the-badge&logo=html5&logoColor=e8c48a&labelColor=3d0c14" alt="HTML" />
+  <img src="https://img.shields.io/badge/CSS-6b1426?style=for-the-badge&logo=css3&logoColor=e8c48a&labelColor=3d0c14" alt="CSS" />
+  <img src="https://img.shields.io/badge/JavaScript-6b1426?style=for-the-badge&logo=javascript&logoColor=e8c48a&labelColor=3d0c14" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Python-6b1426?style=for-the-badge&logo=python&logoColor=e8c48a&labelColor=3d0c14" alt="Python" />
+  <img src="https://img.shields.io/badge/Git-6b1426?style=for-the-badge&logo=git&logoColor=e8c48a&labelColor=3d0c14" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-6b1426?style=for-the-badge&logo=github&logoColor=e8c48a&labelColor=3d0c14" alt="GitHub" />
+  <img src="https://img.shields.io/badge/VS_Code-6b1426?style=for-the-badge&logo=visualstudiocode&logoColor=e8c48a&labelColor=3d0c14" alt="VS Code" />
 </p>
+
+<img src="https://raw.githubusercontent.com/72tefarie-art/72tefarie-art/main/sparkle-divider.gif" alt="divider" />
 
 ### 🐍 Contribution Snake
 <div align="center">
@@ -56,21 +60,24 @@
   </picture>
 </div>
 
-### 📊 GitHub Stats
-<p>
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=72tefarie-art&show_icons=true&hide_border=true&bg_color=3d0c14&title_color=e8c48a&text_color=f3e6d0&icon_color=b03a5b&ring_color=c9a06a" alt="GitHub Stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=72tefarie-art&layout=compact&hide_border=true&bg_color=3d0c14&title_color=e8c48a&text_color=f3e6d0" alt="Top Languages" />
+<img src="https://raw.githubusercontent.com/72tefarie-art/72tefarie-art/main/sparkle-divider.gif" alt="divider" />
+
+### 📊 GitHub Stats <img src="https://raw.githubusercontent.com/72tefarie-art/72tefarie-art/main/bow-sticker.gif" height="40" alt="bow" />
+<p align="center">
+  <a href="https://github.com/72tefarie-art?tab=repositories"><img src="https://img.shields.io/badge/Repositories-12-6b1426?style=for-the-badge&labelColor=3d0c14&logo=github&logoColor=e8c48a" alt="Repositories" /></a>
+  <a href="https://github.com/72tefarie-art?tab=stars"><img src="https://img.shields.io/badge/Stars-2-c9a06a?style=for-the-badge&labelColor=3d0c14&logo=github&logoColor=e8c48a" alt="Stars" /></a>
 </p>
 
-### 🌷 Pinned Projects
-<p>
-  <a href="https://github.com/72tefarie-art/mahjongg-ai-engine"><img src="https://github-readme-stats.vercel.app/api/pin/?username=72tefarie-art&repo=mahjongg-ai-engine&hide_border=true&bg_color=3d0c14&title_color=e8c48a&text_color=f3e6d0&icon_color=b03a5b" alt="mahjongg-ai-engine" /></a>
-  <a href="https://github.com/72tefarie-art/taste-space-"><img src="https://github-readme-stats.vercel.app/api/pin/?username=72tefarie-art&repo=taste-space-&hide_border=true&bg_color=3d0c14&title_color=e8c48a&text_color=f3e6d0&icon_color=b03a5b" alt="taste-space-" /></a>
-  <a href="https://github.com/72tefarie-art/event-optimizer"><img src="https://github-readme-stats.vercel.app/api/pin/?username=72tefarie-art&repo=event-optimizer&hide_border=true&bg_color=3d0c14&title_color=e8c48a&text_color=f3e6d0&icon_color=b03a5b" alt="event-optimizer" /></a>
-  <a href="https://github.com/72tefarie-art/driving-sim-lowtech"><img src="https://github-readme-stats.vercel.app/api/pin/?username=72tefarie-art&repo=driving-sim-lowtech&hide_border=true&bg_color=3d0c14&title_color=e8c48a&text_color=f3e6d0&icon_color=b03a5b" alt="driving-sim-lowtech" /></a>
+<img src="https://raw.githubusercontent.com/72tefarie-art/72tefarie-art/main/sparkle-divider.gif" alt="divider" />
+
+### 🌷 Pinned Projects <img src="https://raw.githubusercontent.com/72tefarie-art/72tefarie-art/main/lily-sticker.gif" height="40" alt="lily" />
+<p align="center">
+  <a href="https://github.com/72tefarie-art/mahjongg-ai-engine"><img src="https://img.shields.io/badge/mahjongg--ai--engine-6b1426?style=for-the-badge&labelColor=3d0c14&logo=github&logoColor=e8c48a" alt="mahjongg-ai-engine" /></a>
+  <a href="https://github.com/72tefarie-art/taste-space-"><img src="https://img.shields.io/badge/taste--space---6b1426?style=for-the-badge&labelColor=3d0c14&logo=github&logoColor=e8c48a" alt="taste-space-" /></a>
+  <a href="https://github.com/72tefarie-art/event-optimizer"><img src="https://img.shields.io/badge/event--optimizer-6b1426?style=for-the-badge&labelColor=3d0c14&logo=github&logoColor=e8c48a" alt="event-optimizer" /></a>
+  <a href="https://github.com/72tefarie-art/driving-sim-lowtech"><img src="https://img.shields.io/badge/driving--sim--lowtech-6b1426?style=for-the-badge&labelColor=3d0c14&logo=github&logoColor=e8c48a" alt="driving-sim-lowtech" /></a>
 </p>
 
-<img width="800" height="170" alt="footer-4" src="https://github.com/user-attachments/assets/7e9d5dff-9887-43d9-a3e3-5aa35b742df3" />
-
+<img src="https://raw.githubusercontent.com/72tefarie-art/72tefarie-art/main/footer.gif" alt="footer text" />
 
 </div>
