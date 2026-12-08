@@ -80,4 +80,4 @@
 
 <img src="https://raw.githubusercontent.com/72tefarie-art/72tefarie-art/main/footer.gif" alt="footer text" />
 
-</div>
+</div> 
