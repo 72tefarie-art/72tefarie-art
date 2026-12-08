@@ -61,7 +61,7 @@
   </picture>
 </div>
 
-<img src="https://raw.githubusercontent.com/72tefarie-art/72tefarie-art/main/sparkle-divider.gif" alt="divider" />
+
 
 ### 📊 GitHub Stats <img src="https://raw.githubusercontent.com/72tefarie-art/72tefarie-art/main/bow-sticker.gif" height="40" alt="bow" />
 <p align="center">
