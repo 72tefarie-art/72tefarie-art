@@ -84,3 +84,6 @@
 
 </div>
   
+<img width="800" height="36" alt="sparkle-divider" src="https://github.com/user-attachments/assets/72d17d51-a586-4897-8bcd-7d9b2fc1202d" />
+<img width="150" height="120" alt="bow-sticker" src="https://github.com/user-attachments/assets/ca02e6e8-168f-4d3c-afc8-0a6d6e510130" />
+<img width="150" height="130" alt="lily-sticker" src="https://github.com/user-attachments/assets/490b399d-b7a0-45df-9167-8bfed40c87c3" />
