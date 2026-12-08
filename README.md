@@ -43,26 +43,6 @@
 
 <img src="https://raw.githubusercontent.com/72tefarie-art/72tefarie-art/main/sparkle-divider.gif" alt="divider" />
 
-### 🐍 Contribution Snake
-<div align="center">
-  <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="https://raw.githubusercontent.com/72tefarie-art/72tefarie-art/output/github-contribution-grid-snake-dark.svg"
-    />
-    <source
-      media="(prefers-color-scheme: light)"
-      srcset="https://raw.githubusercontent.com/72tefarie-art/72tefarie-art/output/github-contribution-grid-snake.svg"
-    />
-    <img
-      alt="GitHub Contribution Snake"
-      src="https://raw.githubusercontent.com/72tefarie-art/72tefarie-art/output/github-contribution-grid-snake.svg"
-    />
-  </picture>
-</div>
-
-<img src="https://raw.githubusercontent.com/72tefarie-art/72tefarie-art/main/sparkle-divider.gif" alt="divider" />
-
 ### 📊 GitHub Stats <img src="https://raw.githubusercontent.com/72tefarie-art/72tefarie-art/main/bow-sticker.gif" height="40" alt="bow" />
 <p align="center">
   <a href="https://github.com/72tefarie-art?tab=repositories"><img src="https://img.shields.io/badge/Repositories-12-6b1426?style=for-the-badge&labelColor=3d0c14&logo=github&logoColor=e8c48a" alt="Repositories" /></a>
