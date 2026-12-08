@@ -2,7 +2,6 @@
 
 <img width="800" height="170" alt="print-header" src="https://github.com/user-attachments/assets/cc18f3aa-de78-404e-8a81-36645ad148f9" />
 
-
 <img width="800" height="170" alt="intro-typing-5" src="https://github.com/user-attachments/assets/e40a627a-8c76-4d61-86bd-6dddb89aacc1" />
 
 
