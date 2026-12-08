@@ -1,9 +1,8 @@
 <div align="center">
 
-<img width="800" height="170" alt="print-header" src="https://github.com/user-attachments/assets/cc18f3aa-de78-404e-8a81-36645ad148f9" />
+<img src="https://raw.githubusercontent.com/72tefarie-art/72tefarie-art/main/print-header.gif" alt="header" />
 
-<img width="800" height="170" alt="intro-typing-5" src="https://github.com/user-attachments/assets/e40a627a-8c76-4d61-86bd-6dddb89aacc1" />
-
+<img src="https://raw.githubusercontent.com/72tefarie-art/72tefarie-art/main/intro-typing.gif" alt="intro" />
 
 <p>
   <a href="https://linkedin.com/in/tsegeredatefarie"><img src="https://img.shields.io/badge/LinkedIn-6b1426?style=for-the-badge&logo=linkedin&logoColor=f3e6d0" alt="LinkedIn" /></a>
@@ -16,13 +15,13 @@
 ## Hi there 👋
 
 - 🔭 I'm currently working on AI engines and tools: Taste-Space (hybrid vector retrieval), Event Optimizer, and Mahjongg AI
-- 🌱 I'm currently learning how to build great ai projects for my ai project portfolio.
-- 👯 I'm looking to collaborate on AI builds and deep tech ventures.
-- 🤔 I'm looking for help with how to think about using ai to make ai projects.
+- 🌱 I'm currently learning **[your input]**
+- 👯 I'm looking to collaborate on AI builds and deep tech ventures **[adjust as needed]**
+- 🤔 I'm looking for help with **[your input]**
 - 💬 Ask me about AI products, vector retrieval, combinatorial rules, event optimization, and venture scouting in AI & deep tech
 - 📫 How to reach me: [LinkedIn](https://linkedin.com/in/tsegeredatefarie) or [Substack](https://substack.com/@tsegeredatefarie)
-- 😄 Pronouns: She/Her.
-- ⚡ Fun fact: I've visited 11 states in the US.
+- 😄 Pronouns: She/Her
+- ⚡ Fun fact: **[your input]**
 
 <div align="center">
 
@@ -79,8 +78,6 @@
   <a href="https://github.com/72tefarie-art/driving-sim-lowtech"><img src="https://img.shields.io/badge/driving--sim--lowtech-6b1426?style=for-the-badge&labelColor=3d0c14&logo=github&logoColor=e8c48a" alt="driving-sim-lowtech" /></a>
 </p>
 
-<img width="800" height="170" alt="footer-5" src="https://github.com/user-attachments/assets/de999a17-3f67-4534-b457-c54eadbd2a70" />
-
+<img src="https://raw.githubusercontent.com/72tefarie-art/72tefarie-art/main/footer.gif" alt="footer text" />
 
 </div>
-  
