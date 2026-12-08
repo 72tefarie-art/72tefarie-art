@@ -79,7 +79,8 @@
   <a href="https://github.com/72tefarie-art/driving-sim-lowtech"><img src="https://img.shields.io/badge/driving--sim--lowtech-6b1426?style=for-the-badge&labelColor=3d0c14&logo=github&logoColor=e8c48a" alt="driving-sim-lowtech" /></a>
 </p>
 
-<img src="https://raw.githubusercontent.com/72tefarie-art/72tefarie-art/main/footer.gif" alt="footer text" />
+<img width="800" height="170" alt="footer-5" src="https://github.com/user-attachments/assets/de999a17-3f67-4534-b457-c54eadbd2a70" />
+
 
 </div>
  
