@@ -16,13 +16,13 @@
 ## Hi there 👋
 
 - 🔭 I'm currently working on AI engines and tools: Taste-Space (hybrid vector retrieval), Event Optimizer, and Mahjongg AI
-- 🌱 I'm currently learning **[your input]**
-- 👯 I'm looking to collaborate on AI builds and deep tech ventures **[adjust as needed]**
-- 🤔 I'm looking for help with **[your input]**
+- 🌱 I'm currently learning how to build great ai projects for my ai project portfolio.
+- 👯 I'm looking to collaborate on AI builds and deep tech ventures.
+- 🤔 I'm looking for help with how to think about using ai to make ai projects.
 - 💬 Ask me about AI products, vector retrieval, combinatorial rules, event optimization, and venture scouting in AI & deep tech
 - 📫 How to reach me: [LinkedIn](https://linkedin.com/in/tsegeredatefarie) or [Substack](https://substack.com/@tsegeredatefarie)
-- 😄 Pronouns: She/Her
-- ⚡ Fun fact: **[your input]**
+- 😄 Pronouns: She/Her.
+- ⚡ Fun fact: I've visited 11 states in the US.
 
 <div align="center">
 
